@@ -1,0 +1,7 @@
+ticket_id,subject,created_at,assigned_at,assignee
+T-401,Password reset,2026-11-20 08:00,2026-11-20 08:15,ali.ahmed
+T-402,VPN not connecting,2026-11-20 08:05,2026-11-20 09:10,sara.khan
+T-403,Printer offline,2026-11-20 08:10,2026-11-20 08:45,bilal.hussain
+T-404,New laptop request,2026-11-20 08:20,,,
+T-405,Email sync issue,2026-11-20 08:30,2026-11-20 09:00,hina.raza
+T-406,Wi-Fi dead zone,2026-11-20 09:00,2026-11-20 10:05,usman.ali
